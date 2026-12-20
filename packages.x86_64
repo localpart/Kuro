@@ -1,0 +1,55 @@
+base
+linux
+mkinitcpio
+mkinitcpio-archiso
+openssh
+syslinux
+
+# --- Kuro additions ---
+iptables
+jack2
+fastfetch
+git
+nano
+nodejs
+npm
+fish
+firefox
+sudo
+networkmanager
+openssh
+vim
+curl
+wget
+htop
+tree
+cmatrix
+yazi
+
+# --- Console + fonts for Nerd Font rendering ---
+kmscon
+pango
+fontconfig
+ttf-dejavu
+ttf-jetbrains-mono-nerd
+ttf-nerd-fonts-symbols-mono
+terminus-font
+kbd
+
+# --- Installer (archinstall + everything it shells out to) ---
+archinstall
+python
+arch-install-scripts
+dosfstools
+e2fsprogs
+btrfs-progs
+xfsprogs
+parted
+gptfdisk
+cryptsetup
+lvm2
+efibootmgr
+
+# --- Pacman live-environment support ---
+reflector
+archlinux-keyring
