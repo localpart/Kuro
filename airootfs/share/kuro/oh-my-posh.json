@@ -1,0 +1,65 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "transient_prompt": { "template": "\ue285 ", "foreground": "#E0E0E0", "background": "transparent" },
+  "upgrade": { "source": "cdn", "interval": "168h", "auto": false, "notice": false },
+  "console_title_template": "{{ .Folder }}",
+  "blocks": [
+    {
+      "type": "prompt", "alignment": "left",
+      "segments": [
+        {
+          "options": { "macos": "\uf179 ", "ubuntu": "\uf31b ", "windows": "\ue62a " },
+          "leading_diamond": "\ue0b2", "trailing_diamond": "<transparent,#FFFFFF>\ue0b2</>",
+          "template": " {{ if .WSL }}WSL at {{ end }}{{.Icon}}",
+          "foreground": "#111111", "background": "#FFFFFF", "type": "os", "style": "diamond"
+        },
+        {
+          "leading_diamond": "\ue0b2", "trailing_diamond": "<transparent,#E0E0E0>\ue0b2</>",
+          "template": "\uf489 {{ .Name }}",
+          "foreground": "#111111", "background": "#E0E0E0", "type": "shell", "style": "diamond"
+        },
+        {
+          "leading_diamond": "\ue0b2", "trailing_diamond": "<transparent,#4A4A4A>\ue0b2</>",
+          "template": "\ue266 MEM: {{ round .PhysicalPercentUsed .Precision }}% | {{ printf \"%.1f\" (divf (sub .PhysicalTotalMemory .PhysicalAvailableMemory) 1073741824) }}/{{ printf \"%.1f\" (divf .PhysicalTotalMemory 1073741824) }}GB \ue266 ",
+          "foreground": "#F5F5F5", "background": "#4A4A4A", "type": "sysinfo", "style": "diamond"
+        },
+        {
+          "options": { "style": "roundrock", "threshold": 0 },
+          "leading_diamond": "\ue0b2", "trailing_diamond": "\ue0b0",
+          "template": " {{ .FormattedMs }} ",
+          "foreground": "#CCCCCC", "background": "#222222", "type": "executiontime", "style": "diamond"
+        }
+      ],
+      "newline": true
+    },
+    {
+      "type": "prompt", "alignment": "right",
+      "segments": [
+        {
+          "options": { "branch_icon": "\ue725 " },
+          "leading_diamond": "\ue0b2", "trailing_diamond": "\ue0b0",
+          "template": " {{ .UpstreamIcon }}{{ .HEAD }}{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }} \uf044 {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }} \uf046 {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }} \ueb4b {{ .StashCount }}{{ end }} ",
+          "foreground": "#111111", "background": "#D4D4D4", "type": "git", "style": "diamond"
+        }
+      ]
+    },
+    {
+      "type": "prompt", "alignment": "left",
+      "segments": [
+        { "template": "\u256d\u2500", "foreground": "#777777", "type": "text", "style": "plain" },
+        { "options": { "time_format": "15:04" }, "template": " \u2665 {{ .CurrentDate | date .Format }} |", "foreground": "#A0A0A0", "type": "time", "style": "plain" },
+        { "template": " \uf292 ", "foreground": "#FFFFFF", "type": "root", "style": "plain" },
+        { "options": { "folder_icon": "\uf07b ", "folder_separator_icon": " \uf061 ", "home_icon": "\ueb06 " }, "template": " {{ .Path }} ", "foreground": "#E5E5E5", "type": "path", "style": "plain" }
+      ],
+      "newline": true
+    },
+    {
+      "type": "prompt", "alignment": "left",
+      "segments": [
+        { "options": { "always_enabled": true }, "template": "\u2570\u2500 ", "foreground": "#777777", "type": "status", "style": "plain" }
+      ],
+      "newline": true
+    }
+  ],
+  "version": 4
+}

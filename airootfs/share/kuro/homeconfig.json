@@ -1,0 +1,28 @@
+{
+  "logo": {
+    "text": "INTAANETTO",
+    "font": "shadow",
+    "colors": ["#303030","#484848","#787878","#a8a8a8","#c0c0c0","#c9c9c9"]
+  },
+  "theme": {
+    "accent": "#ffffff",
+    "border": "#c0c0c0",
+    "text": "#a8a8a8",
+    "dim": "#a8a8a8"
+  },
+  "preset": "custom",
+  "search": {
+    "engine": "custom",
+    "custom": "https://search.tiago.zip/?q="
+  },
+  "greeting": "No trackers. Just a calmer internet.",
+  "searchHint": "Search the web...   (S)",
+  "adblock": true,
+  "exceptions": [],
+  "show": {
+    "keys": true,
+    "stats": true,
+    "localIndex": true
+  },
+  "shortcuts": []
+}
