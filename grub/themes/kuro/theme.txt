@@ -1,0 +1,87 @@
+# GRUB2 Theme: Text-Based Nord Dark/Midnight (Kuro live ISO)
+title-text: ""
+desktop-color: "#121212"
+terminal-font: "Iosevka Nerd Font Propo Regular 14"
+
++ label {
+    top = 12%+0
+    left = 0
+    width = 100%
+    text = "███╗   ██╗██╗ ██████╗ ██╗  ██╗████████╗███████╗ █████╗ ██╗     ██╗     "
+    font = "Iosevka Nerd Font Propo Regular 24"
+    color = "#5e81ac"
+    align = "center"
+}
++ label {
+    top = 12%+31
+    left = 0
+    width = 100%
+    text = "████╗  ██║██║██╔════╝ ██║  ██║╚══██╔══╝██╔════╝██╔══██╗██║     ██║     "
+    font = "Iosevka Nerd Font Propo Regular 24"
+    color = "#5e81ac"
+    align = "center"
+}
++ label {
+    top = 12%+62
+    left = 0
+    width = 100%
+    text = "██╔██╗ ██║██║██║  ███╗███████║   ██║   █████╗  ███████║██║     ██║     "
+    font = "Iosevka Nerd Font Propo Regular 24"
+    color = "#5e81ac"
+    align = "center"
+}
++ label {
+    top = 12%+93
+    left = 0
+    width = 100%
+    text = "██║╚██╗██║██║██║   ██║██╔══██║   ██║   ██╔══╝  ██╔══██║██║     ██║     "
+    font = "Iosevka Nerd Font Propo Regular 24"
+    color = "#5e81ac"
+    align = "center"
+}
++ label {
+    top = 12%+124
+    left = 0
+    width = 100%
+    text = "██║ ╚████║██║╚██████╔╝██║  ██║   ██║   ██║     ██║  ██║███████╗███████╗"
+    font = "Iosevka Nerd Font Propo Regular 24"
+    color = "#5e81ac"
+    align = "center"
+}
++ label {
+    top = 12%+155
+    left = 0
+    width = 100%
+    text = "╚═╝  ╚═══╝╚═╝ ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝     ╚═╝  ╚═╝╚══════╝╚══════╝"
+    font = "Iosevka Nerd Font Propo Regular 24"
+    color = "#5e81ac"
+    align = "center"
+}
+
++ boot_menu {
+    left = 30%
+    top = 42%
+    width = 40%
+    height = 30%
+    item_font = "Iosevka Nerd Font Propo Regular 20"
+    item_color = "#D8DEE9"
+    item_height = 40
+    item_padding = 10
+    item_spacing = 5
+    item_align = "center"
+    selected_item_color = "#A3BE8C"
+    selected_item_bg_color = "#3B4252"
+    scrollbar = false
+}
+
++ label {
+    id = "__info_label__"
+    text = "[↑/↓] select    [Enter] boot    [e] edit    [c] command line"
+    font = "Iosevka Nerd Font Propo Regular 14"
+    color = "#4c566a"
+    align = "center"
+    left = 10%
+    top = 90%
+    width = 80%
+}
+
