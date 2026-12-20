@@ -1,0 +1,2 @@
+# Kuro
+Arch Base Distro
